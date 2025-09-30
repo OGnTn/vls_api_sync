@@ -1,0 +1,26 @@
+{
+  "name": "volley-data-sync-server",
+  "version": "1.0.0",
+  "description": "A server-side application to sync volleyball data to Firestore.",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "firebase",
+    "firestore",
+    "nodejs",
+    "volleyball"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.6.2",
+    "cheerio": "^1.1.2",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "firebase-admin": "^11.11.1",
+    "node-schedule": "^2.1.1"
+  }
+}

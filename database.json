@@ -1,0 +1,119 @@
+{
+  "firestoreSchema": {
+    "series": {
+      "description": "Collection to store information about each league or competition.",
+      "documentId": "sanitized-series-name (e.g., 'nationale-3-dames-c')",
+      "fields": {
+        "name": {
+          "type": "string",
+          "example": "Nationale 3 Dames C",
+          "description": "The full, human-readable name of the series."
+        },
+        "lastUpdated": {
+          "type": "timestamp",
+          "description": "Server timestamp of when the series was last updated."
+        },
+        "rankingTable": {
+          "type": "array",
+          "description": "A pre-sorted array of objects, where each object represents a team's complete ranking data for this series. This is denormalized for efficient reads of the full league table.",
+          "arrayOf": {
+            "type": "map",
+            "fields": {
+              "teamId": {
+                "type": "string",
+                "example": "mendo-booischot-b",
+                "description": "Sanitized ID of the team."
+              },
+              "teamName": {
+                "type": "string",
+                "example": "Mendo Booischot B",
+                "description": "Full name of the team."
+              },
+              "rank": { "type": "string", "example": "01b." },
+              "points": { "type": "number", "example": 7 },
+              "matchesPlayed": { "type": "number", "example": 3 },
+              "wins3_0_3_1": { "type": "number", "example": 1 },
+              "wins3_2": { "type": "number", "example": 2 },
+              "losses3_1_3_0": { "type": "number", "example": 0 },
+              "losses2_3": { "type": "number", "example": 0 },
+              "setsWon": { "type": "number", "example": 9 },
+              "setsLost": { "type": "number", "example": 4 },
+              "forfaits": { "type": "number", "example": 0 },
+              "lastUpdated": { "type": "timestamp", "description": "Timestamp of when this specific ranking entry was scraped." }
+            }
+          }
+        }
+      }
+    },
+    "teams": {
+      "description": "Central collection for all team information and their rankings across multiple series.",
+      "documentId": "sanitized-team-name (e.g., 'mendo-booischot-b')",
+      "fields": {
+        "name": {
+          "type": "string",
+          "example": "Mendo Booischot B",
+          "description": "The full, human-readable name of the team."
+        },
+        "seriesList": {
+          "type": "array",
+          "example": ["nationale-3-dames-c", "another-series-id"],
+          "description": "An array of sanitized series IDs for efficient querying of teams in a league."
+        },
+        "rankings": {
+          "type": "map",
+          "description": "A map where each key is a sanitized series ID and the value is the ranking data for that series.",
+          "subfields": {
+            "sanitized-series-name": {
+              "type": "map",
+              "fields": {
+                "rank": { "type": "string", "example": "01b." },
+                "points": { "type": "number", "example": 7 },
+                "matchesPlayed": { "type": "number", "example": 3 },
+                "wins3_0_3_1": { "type": "number", "example": 1 },
+                "wins3_2": { "type": "number", "example": 2 },
+                "losses3_1_3_0": { "type": "number", "example": 0 },
+                "losses2_3": { "type": "number", "example": 0 },
+                "setsWon": { "type": "number", "example": 9 },
+                "setsLost": { "type": "number", "example": 4 },
+                "forfaits": { "type": "number", "example": 0 },
+                "lastUpdated": { "type": "timestamp", "description": "Timestamp of when this specific ranking was scraped." }
+              }
+            }
+          }
+        }
+      }
+    },
+    "matches": {
+      "description": "Collection for every individual match, linking teams and series.",
+      "documentId": "unique-match-id (from API)",
+      "fields": {
+        "matchId": { "type": "string", "description": "The original unique ID from the API." },
+        "seriesId": { "type": "string", "example": "nationale-3-dames-c", "description": "Sanitized ID to link to the 'series' collection." },
+        "homeTeamId": { "type": "string", "example": "mendo-booischot-b", "description": "Sanitized ID for the home team." },
+        "visitorTeamId": { "type": "string", "example": "another-team-id", "description": "Sanitized ID for the visitor team." },
+        "homeTeamName": { "type": "string", "description": "Denormalized full name for quick display." },
+        "visitorTeamName": { "type": "string", "description": "Denormalized full name for quick display." },
+        "matchDate": { "type": "timestamp", "description": "The scheduled date and time of the match." },
+        "status": { "type": "string", "example": "Upcoming | Live | Finished" },
+        "venue": { "type": "string", "example": "Sporthal De Ring" },
+        "score": { "type": "string | null", "example": "3 - 1" },
+        "sets": { "type": "string | null", "example": "(25-20, 22-25, 25-18, 25-22)" },
+        "lastUpdated": { "type": "timestamp", "description": "Server timestamp of when the match was last synced." },
+        "liveData": {
+          "type": "map",
+          "optional": true,
+          "description": "Present only when the match status is 'Live'.",
+          "fields": {
+            "scoreHome": { "type": "number" },
+            "scoreVisitors": { "type": "number" },
+            "set1": { "type": "string", "example": "25-20" },
+            "set2": { "type": "string", "example": "22-25" },
+            "set3": { "type": "string", "example": "25-18" },
+            "set4": { "type": "string", "example": "25-22" },
+            "set5": { "type": "string", "example": "0-0" }
+          }
+        }
+      }
+    }
+  }
+}

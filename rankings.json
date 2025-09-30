@@ -1,0 +1,3098 @@
+[
+  {
+    "teamId": "vt-marke-webis-wevelgem-a",
+    "name": "VT Marke-Webis Wevelgem A",
+    "seriesName": "Nationale 1 Heren",
+    "ranking": {
+      "rank": "01a.",
+      "points": 6,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 2,
+      "wins3_2": 0,
+      "losses3_1_3_0": 1,
+      "losses2_3": 0,
+      "setsWon": 7,
+      "setsLost": 4,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.585Z"
+  },
+  {
+    "teamId": "mendo-booischot-a",
+    "name": "Mendo Booischot A",
+    "seriesName": "Nationale 1 Heren",
+    "ranking": {
+      "rank": "01b.",
+      "points": 6,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 1,
+      "wins3_2": 1,
+      "losses3_1_3_0": 0,
+      "losses2_3": 1,
+      "setsWon": 8,
+      "setsLost": 5,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.586Z"
+  },
+  {
+    "teamId": "hellvoc-hemiksem-schelle-a",
+    "name": "Hellvoc Hemiksem-Schelle A",
+    "seriesName": "Nationale 1 Heren",
+    "ranking": {
+      "rank": "01c.",
+      "points": 6,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 1,
+      "wins3_2": 1,
+      "losses3_1_3_0": 0,
+      "losses2_3": 1,
+      "setsWon": 8,
+      "setsLost": 6,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.586Z"
+  },
+  {
+    "teamId": "bw-nivelles-volley-a",
+    "name": "BW Nivelles Volley A",
+    "seriesName": "Nationale 1 Heren",
+    "ranking": {
+      "rank": "01d.",
+      "points": 6,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 1,
+      "wins3_2": 1,
+      "losses3_1_3_0": 0,
+      "losses2_3": 1,
+      "setsWon": 8,
+      "setsLost": 6,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.586Z"
+  },
+  {
+    "teamId": "servantes-volley-noorderkempen-a",
+    "name": "Servantes Volley Noorderkempen A",
+    "seriesName": "Nationale 1 Heren",
+    "ranking": {
+      "rank": "05a.",
+      "points": 5,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 1,
+      "wins3_2": 1,
+      "losses3_1_3_0": 1,
+      "losses2_3": 0,
+      "setsWon": 7,
+      "setsLost": 6,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.586Z"
+  },
+  {
+    "teamId": "vamos-stekene---sint-gillis-waas-a",
+    "name": "Vamos Stekene - Sint-Gillis-Waas A",
+    "seriesName": "Nationale 1 Heren",
+    "ranking": {
+      "rank": "05b.",
+      "points": 5,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 0,
+      "wins3_2": 2,
+      "losses3_1_3_0": 0,
+      "losses2_3": 1,
+      "setsWon": 8,
+      "setsLost": 7,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.586Z"
+  },
+  {
+    "teamId": "vc-feniks-haacht-a",
+    "name": "VC Feniks Haacht A",
+    "seriesName": "Nationale 1 Heren",
+    "ranking": {
+      "rank": "05c.",
+      "points": 5,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 1,
+      "wins3_2": 0,
+      "losses3_1_3_0": 0,
+      "losses2_3": 2,
+      "setsWon": 7,
+      "setsLost": 7,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.586Z"
+  },
+  {
+    "teamId": "caruur-volley-gent-b",
+    "name": "Caruur Volley Gent B",
+    "seriesName": "Nationale 1 Heren",
+    "ranking": {
+      "rank": "08.",
+      "points": 4,
+      "matchesPlayed": 2,
+      "wins3_0_3_1": 0,
+      "wins3_2": 2,
+      "losses3_1_3_0": 0,
+      "losses2_3": 0,
+      "setsWon": 6,
+      "setsLost": 4,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.586Z"
+  },
+  {
+    "teamId": "kwadro-amigos-sint-antonius-zoersel-a",
+    "name": "KwadrO Amigos Sint-Antonius Zoersel A",
+    "seriesName": "Nationale 1 Heren",
+    "ranking": {
+      "rank": "09a.",
+      "points": 3,
+      "matchesPlayed": 2,
+      "wins3_0_3_1": 0,
+      "wins3_2": 1,
+      "losses3_1_3_0": 0,
+      "losses2_3": 1,
+      "setsWon": 5,
+      "setsLost": 5,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.586Z"
+  },
+  {
+    "teamId": "topsport-school-vilvoorde-a",
+    "name": "Topsport School Vilvoorde A",
+    "seriesName": "Nationale 1 Heren",
+    "ranking": {
+      "rank": "09b.",
+      "points": 3,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 1,
+      "wins3_2": 0,
+      "losses3_1_3_0": 2,
+      "losses2_3": 0,
+      "setsWon": 5,
+      "setsLost": 7,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.586Z"
+  },
+  {
+    "teamId": "teamfisk-volley-klein-brabant-puurs-sint-amands-a",
+    "name": "TeamFisk Volley Klein-Brabant Puurs-Sint-Amands A",
+    "seriesName": "Nationale 1 Heren",
+    "ranking": {
+      "rank": "11.",
+      "points": 2,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 0,
+      "wins3_2": 0,
+      "losses3_1_3_0": 1,
+      "losses2_3": 2,
+      "setsWon": 5,
+      "setsLost": 9,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.587Z"
+  },
+  {
+    "teamId": "reno-energy-vb-esneux-a",
+    "name": "Reno Energy VB Esneux A",
+    "seriesName": "Nationale 1 Heren",
+    "ranking": {
+      "rank": "12a.",
+      "points": 0,
+      "matchesPlayed": 1,
+      "wins3_0_3_1": 0,
+      "wins3_2": 0,
+      "losses3_1_3_0": 1,
+      "losses2_3": 0,
+      "setsWon": 1,
+      "setsLost": 3,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.587Z"
+  },
+  {
+    "teamId": "rembert-torhout-heren-a",
+    "name": "Rembert Torhout Heren A",
+    "seriesName": "Nationale 1 Heren",
+    "ranking": {
+      "rank": "12b.",
+      "points": 0,
+      "matchesPlayed": 2,
+      "wins3_0_3_1": 0,
+      "wins3_2": 0,
+      "losses3_1_3_0": 2,
+      "losses2_3": 0,
+      "setsWon": 0,
+      "setsLost": 6,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.587Z"
+  },
+  {
+    "teamId": "skill-tournai-a",
+    "name": "Skill Tournai A",
+    "seriesName": "Nationale 2 Heren A",
+    "ranking": {
+      "rank": "01a.",
+      "points": 9,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 3,
+      "wins3_2": 0,
+      "losses3_1_3_0": 0,
+      "losses2_3": 0,
+      "setsWon": 9,
+      "setsLost": 0,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.588Z"
+  },
+  {
+    "teamId": "kvc-zoersel-a",
+    "name": "KVC Zoersel A",
+    "seriesName": "Nationale 2 Heren A",
+    "ranking": {
+      "rank": "01b.",
+      "points": 9,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 3,
+      "wins3_2": 0,
+      "losses3_1_3_0": 0,
+      "losses2_3": 0,
+      "setsWon": 9,
+      "setsLost": 2,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.588Z"
+  },
+  {
+    "teamId": "rembert-torhout-heren-b",
+    "name": "Rembert Torhout Heren B",
+    "seriesName": "Nationale 2 Heren A",
+    "ranking": {
+      "rank": "03.",
+      "points": 8,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 2,
+      "wins3_2": 1,
+      "losses3_1_3_0": 0,
+      "losses2_3": 0,
+      "setsWon": 9,
+      "setsLost": 2,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.589Z"
+  },
+  {
+    "teamId": "vc-packo-zedelgem-heren-a",
+    "name": "VC Packo Zedelgem Heren A",
+    "seriesName": "Nationale 2 Heren A",
+    "ranking": {
+      "rank": "04.",
+      "points": 7,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 2,
+      "wins3_2": 0,
+      "losses3_1_3_0": 0,
+      "losses2_3": 1,
+      "setsWon": 8,
+      "setsLost": 4,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.589Z"
+  },
+  {
+    "teamId": "grinta-lint-a",
+    "name": "Grinta Lint A",
+    "seriesName": "Nationale 2 Heren A",
+    "ranking": {
+      "rank": "05.",
+      "points": 5,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 1,
+      "wins3_2": 0,
+      "losses3_1_3_0": 0,
+      "losses2_3": 2,
+      "setsWon": 7,
+      "setsLost": 6,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.589Z"
+  },
+  {
+    "teamId": "fh-nijlen-a",
+    "name": "FH Nijlen A",
+    "seriesName": "Nationale 2 Heren A",
+    "ranking": {
+      "rank": "06a.",
+      "points": 3,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 1,
+      "wins3_2": 0,
+      "losses3_1_3_0": 2,
+      "losses2_3": 0,
+      "setsWon": 4,
+      "setsLost": 6,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.589Z"
+  },
+  {
+    "teamId": "koninklijke-msiks-blaasveld-vc-a",
+    "name": "Koninklijke msiks Blaasveld VC A",
+    "seriesName": "Nationale 2 Heren A",
+    "ranking": {
+      "rank": "06b.",
+      "points": 3,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 0,
+      "wins3_2": 1,
+      "losses3_1_3_0": 1,
+      "losses2_3": 1,
+      "setsWon": 5,
+      "setsLost": 8,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.589Z"
+  },
+  {
+    "teamId": "knack-roeselare-b",
+    "name": "Knack Roeselare B",
+    "seriesName": "Nationale 2 Heren A",
+    "ranking": {
+      "rank": "06c.",
+      "points": 3,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 1,
+      "wins3_2": 0,
+      "losses3_1_3_0": 2,
+      "losses2_3": 0,
+      "setsWon": 4,
+      "setsLost": 7,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.589Z"
+  },
+  {
+    "teamId": "volley-eternit-kapelle-op-den-bos-a",
+    "name": "Volley Eternit Kapelle-op-den-Bos A",
+    "seriesName": "Nationale 2 Heren A",
+    "ranking": {
+      "rank": "06d.",
+      "points": 3,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 1,
+      "wins3_2": 0,
+      "losses3_1_3_0": 2,
+      "losses2_3": 0,
+      "setsWon": 3,
+      "setsLost": 7,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.589Z"
+  },
+  {
+    "teamId": "fixit-volley-kalmthout-a",
+    "name": "Fixit Volley Kalmthout A",
+    "seriesName": "Nationale 2 Heren A",
+    "ranking": {
+      "rank": "10a.",
+      "points": 2,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 0,
+      "wins3_2": 1,
+      "losses3_1_3_0": 2,
+      "losses2_3": 0,
+      "setsWon": 5,
+      "setsLost": 8,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.589Z"
+  },
+  {
+    "teamId": "hz-93-hofstade-zemst-a",
+    "name": "HZ 93 Hofstade-Zemst A",
+    "seriesName": "Nationale 2 Heren A",
+    "ranking": {
+      "rank": "10b.",
+      "points": 2,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 0,
+      "wins3_2": 1,
+      "losses3_1_3_0": 2,
+      "losses2_3": 0,
+      "setsWon": 3,
+      "setsLost": 8,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.589Z"
+  },
+  {
+    "teamId": "kwadro-amigos-sint-antonius-zoersel-b",
+    "name": "KwadrO Amigos Sint-Antonius Zoersel B",
+    "seriesName": "Nationale 2 Heren A",
+    "ranking": {
+      "rank": "12.",
+      "points": 0,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 0,
+      "wins3_2": 0,
+      "losses3_1_3_0": 3,
+      "losses2_3": 0,
+      "setsWon": 1,
+      "setsLost": 9,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.589Z"
+  },
+  {
+    "teamId": "vc-greenyard-maaseik-b",
+    "name": "VC Greenyard Maaseik B",
+    "seriesName": "Nationale 2 Heren B",
+    "ranking": {
+      "rank": "01.",
+      "points": 9,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 3,
+      "wins3_2": 0,
+      "losses3_1_3_0": 0,
+      "losses2_3": 0,
+      "setsWon": 9,
+      "setsLost": 2,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.590Z"
+  },
+  {
+    "teamId": "sporta-brussels-volley-a",
+    "name": "Sporta Brussels Volley A",
+    "seriesName": "Nationale 2 Heren B",
+    "ranking": {
+      "rank": "02a.",
+      "points": 6,
+      "matchesPlayed": 2,
+      "wins3_0_3_1": 2,
+      "wins3_2": 0,
+      "losses3_1_3_0": 0,
+      "losses2_3": 0,
+      "setsWon": 6,
+      "setsLost": 2,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.590Z"
+  },
+  {
+    "teamId": "waremme-volley-b",
+    "name": "Waremme Volley B",
+    "seriesName": "Nationale 2 Heren B",
+    "ranking": {
+      "rank": "02b.",
+      "points": 6,
+      "matchesPlayed": 2,
+      "wins3_0_3_1": 2,
+      "wins3_2": 0,
+      "losses3_1_3_0": 0,
+      "losses2_3": 0,
+      "setsWon": 6,
+      "setsLost": 2,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.590Z"
+  },
+  {
+    "teamId": "volley-team-initia-hasselt-a",
+    "name": "Volley Team Initia Hasselt A",
+    "seriesName": "Nationale 2 Heren B",
+    "ranking": {
+      "rank": "02c.",
+      "points": 6,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 2,
+      "wins3_2": 0,
+      "losses3_1_3_0": 1,
+      "losses2_3": 0,
+      "setsWon": 6,
+      "setsLost": 3,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.590Z"
+  },
+  {
+    "teamId": "vbc-guibertin-c",
+    "name": "VBC Guibertin C",
+    "seriesName": "Nationale 2 Heren B",
+    "ranking": {
+      "rank": "05.",
+      "points": 5,
+      "matchesPlayed": 2,
+      "wins3_0_3_1": 1,
+      "wins3_2": 1,
+      "losses3_1_3_0": 0,
+      "losses2_3": 0,
+      "setsWon": 6,
+      "setsLost": 2,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.590Z"
+  },
+  {
+    "teamId": "bw-nivelles-volley-b",
+    "name": "BW Nivelles Volley B",
+    "seriesName": "Nationale 2 Heren B",
+    "ranking": {
+      "rank": "06a.",
+      "points": 3,
+      "matchesPlayed": 2,
+      "wins3_0_3_1": 1,
+      "wins3_2": 0,
+      "losses3_1_3_0": 1,
+      "losses2_3": 0,
+      "setsWon": 4,
+      "setsLost": 3,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.590Z"
+  },
+  {
+    "teamId": "volley-haasrode-leuven-b",
+    "name": "Volley Haasrode Leuven B",
+    "seriesName": "Nationale 2 Heren B",
+    "ranking": {
+      "rank": "06b.",
+      "points": 3,
+      "matchesPlayed": 2,
+      "wins3_0_3_1": 1,
+      "wins3_2": 0,
+      "losses3_1_3_0": 1,
+      "losses2_3": 0,
+      "setsWon": 3,
+      "setsLost": 4,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.590Z"
+  },
+  {
+    "teamId": "matheco-namur-volley-a",
+    "name": "Matheco Namur Volley A",
+    "seriesName": "Nationale 2 Heren B",
+    "ranking": {
+      "rank": "06c.",
+      "points": 3,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 1,
+      "wins3_2": 0,
+      "losses3_1_3_0": 2,
+      "losses2_3": 0,
+      "setsWon": 4,
+      "setsLost": 6,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.591Z"
+  },
+  {
+    "teamId": "vbc-guibertin-b",
+    "name": "VBC Guibertin B",
+    "seriesName": "Nationale 2 Heren B",
+    "ranking": {
+      "rank": "09.",
+      "points": 1,
+      "matchesPlayed": 2,
+      "wins3_0_3_1": 0,
+      "wins3_2": 0,
+      "losses3_1_3_0": 1,
+      "losses2_3": 1,
+      "setsWon": 3,
+      "setsLost": 6,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.591Z"
+  },
+  {
+    "teamId": "bruxelles-est-vc-a",
+    "name": "Bruxelles Est VC A",
+    "seriesName": "Nationale 2 Heren B",
+    "ranking": {
+      "rank": "10a.",
+      "points": 0,
+      "matchesPlayed": 2,
+      "wins3_0_3_1": 0,
+      "wins3_2": 0,
+      "losses3_1_3_0": 2,
+      "losses2_3": 0,
+      "setsWon": 2,
+      "setsLost": 6,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.591Z"
+  },
+  {
+    "teamId": "kvc-lensonline-genk-a",
+    "name": "KVC Lensonline Genk A",
+    "seriesName": "Nationale 2 Heren B",
+    "ranking": {
+      "rank": "10b.",
+      "points": 0,
+      "matchesPlayed": 2,
+      "wins3_0_3_1": 0,
+      "wins3_2": 0,
+      "losses3_1_3_0": 2,
+      "losses2_3": 0,
+      "setsWon": 1,
+      "setsLost": 6,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.591Z"
+  },
+  {
+    "teamId": "kivola-riemst-a",
+    "name": "Kivola Riemst A",
+    "seriesName": "Nationale 2 Heren B",
+    "ranking": {
+      "rank": "10c.",
+      "points": 0,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 0,
+      "wins3_2": 0,
+      "losses3_1_3_0": 3,
+      "losses2_3": 0,
+      "setsWon": 1,
+      "setsLost": 9,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.591Z"
+  },
+  {
+    "teamId": "sferos-vbk-deinze-a",
+    "name": "Sferos VBK Deinze A",
+    "seriesName": "Nationale 3 Heren A",
+    "ranking": {
+      "rank": "01.",
+      "points": 9,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 3,
+      "wins3_2": 0,
+      "losses3_1_3_0": 0,
+      "losses2_3": 0,
+      "setsWon": 9,
+      "setsLost": 2,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.592Z"
+  },
+  {
+    "teamId": "knack-roeselare-c",
+    "name": "Knack Roeselare C",
+    "seriesName": "Nationale 3 Heren A",
+    "ranking": {
+      "rank": "02a.",
+      "points": 6,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 2,
+      "wins3_2": 0,
+      "losses3_1_3_0": 1,
+      "losses2_3": 0,
+      "setsWon": 7,
+      "setsLost": 4,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.592Z"
+  },
+  {
+    "teamId": "vc-felco-gavere-a",
+    "name": "VC Felco Gavere A",
+    "seriesName": "Nationale 3 Heren A",
+    "ranking": {
+      "rank": "02b.",
+      "points": 6,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 2,
+      "wins3_2": 0,
+      "losses3_1_3_0": 1,
+      "losses2_3": 0,
+      "setsWon": 7,
+      "setsLost": 5,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.592Z"
+  },
+  {
+    "teamId": "roepovo-poperinge-a",
+    "name": "Roepovo Poperinge A",
+    "seriesName": "Nationale 3 Heren A",
+    "ranking": {
+      "rank": "04.",
+      "points": 5,
+      "matchesPlayed": 2,
+      "wins3_0_3_1": 1,
+      "wins3_2": 1,
+      "losses3_1_3_0": 0,
+      "losses2_3": 0,
+      "setsWon": 6,
+      "setsLost": 2,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.592Z"
+  },
+  {
+    "teamId": "rembert-torhout-heren-c",
+    "name": "Rembert Torhout Heren C",
+    "seriesName": "Nationale 3 Heren A",
+    "ranking": {
+      "rank": "05.",
+      "points": 4,
+      "matchesPlayed": 2,
+      "wins3_0_3_1": 1,
+      "wins3_2": 0,
+      "losses3_1_3_0": 0,
+      "losses2_3": 1,
+      "setsWon": 5,
+      "setsLost": 4,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.593Z"
+  },
+  {
+    "teamId": "forza-evo-volley-oudenaarde-a",
+    "name": "Forza Evo Volley Oudenaarde A",
+    "seriesName": "Nationale 3 Heren A",
+    "ranking": {
+      "rank": "06a.",
+      "points": 3,
+      "matchesPlayed": 2,
+      "wins3_0_3_1": 1,
+      "wins3_2": 0,
+      "losses3_1_3_0": 1,
+      "losses2_3": 0,
+      "setsWon": 4,
+      "setsLost": 3,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.593Z"
+  },
+  {
+    "teamId": "vc-pervol-ruiselede-a",
+    "name": "VC Pervol Ruiselede A",
+    "seriesName": "Nationale 3 Heren A",
+    "ranking": {
+      "rank": "06b.",
+      "points": 3,
+      "matchesPlayed": 2,
+      "wins3_0_3_1": 1,
+      "wins3_2": 0,
+      "losses3_1_3_0": 1,
+      "losses2_3": 0,
+      "setsWon": 4,
+      "setsLost": 4,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.593Z"
+  },
+  {
+    "teamId": "olva-brugge-a",
+    "name": "Olva Brugge A",
+    "seriesName": "Nationale 3 Heren A",
+    "ranking": {
+      "rank": "06c.",
+      "points": 3,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 1,
+      "wins3_2": 0,
+      "losses3_1_3_0": 2,
+      "losses2_3": 0,
+      "setsWon": 5,
+      "setsLost": 7,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.593Z"
+  },
+  {
+    "teamId": "promo-v.t.-mouscron-a",
+    "name": "Promo V.T. Mouscron A",
+    "seriesName": "Nationale 3 Heren A",
+    "ranking": {
+      "rank": "06d.",
+      "points": 3,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 1,
+      "wins3_2": 0,
+      "losses3_1_3_0": 2,
+      "losses2_3": 0,
+      "setsWon": 4,
+      "setsLost": 6,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.593Z"
+  },
+  {
+    "teamId": "balti-kortrijk-spurs-a",
+    "name": "Balti Kortrijk Spurs A",
+    "seriesName": "Nationale 3 Heren A",
+    "ranking": {
+      "rank": "06e.",
+      "points": 3,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 1,
+      "wins3_2": 0,
+      "losses3_1_3_0": 2,
+      "losses2_3": 0,
+      "setsWon": 3,
+      "setsLost": 6,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.593Z"
+  },
+  {
+    "teamId": "vc-kalken-a",
+    "name": "VC Kalken A",
+    "seriesName": "Nationale 3 Heren A",
+    "ranking": {
+      "rank": "11.",
+      "points": 2,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 0,
+      "wins3_2": 1,
+      "losses3_1_3_0": 2,
+      "losses2_3": 0,
+      "setsWon": 4,
+      "setsLost": 8,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.593Z"
+  },
+  {
+    "teamId": "volley-team-peruwelz-a",
+    "name": "Volley Team Peruwelz A",
+    "seriesName": "Nationale 3 Heren A",
+    "ranking": {
+      "rank": "12.",
+      "points": 1,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 0,
+      "wins3_2": 0,
+      "losses3_1_3_0": 2,
+      "losses2_3": 1,
+      "setsWon": 2,
+      "setsLost": 9,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.593Z"
+  },
+  {
+    "teamId": "kruikenburg-ternat-a",
+    "name": "Kruikenburg Ternat A",
+    "seriesName": "Nationale 3 Heren B",
+    "ranking": {
+      "rank": "01.",
+      "points": 9,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 3,
+      "wins3_2": 0,
+      "losses3_1_3_0": 0,
+      "losses2_3": 0,
+      "setsWon": 9,
+      "setsLost": 0,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.595Z"
+  },
+  {
+    "teamId": "dakwerken-de-vos-denderhoutem-a",
+    "name": "Dakwerken De Vos Denderhoutem A",
+    "seriesName": "Nationale 3 Heren B",
+    "ranking": {
+      "rank": "02a.",
+      "points": 6,
+      "matchesPlayed": 2,
+      "wins3_0_3_1": 2,
+      "wins3_2": 0,
+      "losses3_1_3_0": 0,
+      "losses2_3": 0,
+      "setsWon": 6,
+      "setsLost": 2,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.595Z"
+  },
+  {
+    "teamId": "berg-op-wijgmaal-a",
+    "name": "Berg-op Wijgmaal A",
+    "seriesName": "Nationale 3 Heren B",
+    "ranking": {
+      "rank": "02b.",
+      "points": 6,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 1,
+      "wins3_2": 1,
+      "losses3_1_3_0": 0,
+      "losses2_3": 1,
+      "setsWon": 8,
+      "setsLost": 5,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.595Z"
+  },
+  {
+    "teamId": "royal-ads-la-louvière",
+    "name": "Royal ADS La Louvière",
+    "seriesName": "Nationale 3 Heren B",
+    "ranking": {
+      "rank": "04.",
+      "points": 5,
+      "matchesPlayed": 2,
+      "wins3_0_3_1": 1,
+      "wins3_2": 1,
+      "losses3_1_3_0": 0,
+      "losses2_3": 0,
+      "setsWon": 6,
+      "setsLost": 2,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.595Z"
+  },
+  {
+    "teamId": "baudour-js-a",
+    "name": "Baudour JS A",
+    "seriesName": "Nationale 3 Heren B",
+    "ranking": {
+      "rank": "05a.",
+      "points": 3,
+      "matchesPlayed": 1,
+      "wins3_0_3_1": 1,
+      "wins3_2": 0,
+      "losses3_1_3_0": 0,
+      "losses2_3": 0,
+      "setsWon": 3,
+      "setsLost": 0,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.595Z"
+  },
+  {
+    "teamId": "walhain-vc-a",
+    "name": "Walhain VC A",
+    "seriesName": "Nationale 3 Heren B",
+    "ranking": {
+      "rank": "05b.",
+      "points": 3,
+      "matchesPlayed": 2,
+      "wins3_0_3_1": 1,
+      "wins3_2": 0,
+      "losses3_1_3_0": 1,
+      "losses2_3": 0,
+      "setsWon": 3,
+      "setsLost": 3,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.595Z"
+  },
+  {
+    "teamId": "walhain-vc-b",
+    "name": "Walhain VC B",
+    "seriesName": "Nationale 3 Heren B",
+    "ranking": {
+      "rank": "05c.",
+      "points": 3,
+      "matchesPlayed": 2,
+      "wins3_0_3_1": 1,
+      "wins3_2": 0,
+      "losses3_1_3_0": 1,
+      "losses2_3": 0,
+      "setsWon": 3,
+      "setsLost": 3,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.595Z"
+  },
+  {
+    "teamId": "vc-delhaize-lede-a",
+    "name": "VC Delhaize Lede A",
+    "seriesName": "Nationale 3 Heren B",
+    "ranking": {
+      "rank": "05d.",
+      "points": 3,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 0,
+      "wins3_2": 1,
+      "losses3_1_3_0": 1,
+      "losses2_3": 1,
+      "setsWon": 6,
+      "setsLost": 8,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.595Z"
+  },
+  {
+    "teamId": "volley-haasrode-leuven-c",
+    "name": "Volley Haasrode Leuven C",
+    "seriesName": "Nationale 3 Heren B",
+    "ranking": {
+      "rank": "09.",
+      "points": 1,
+      "matchesPlayed": 1,
+      "wins3_0_3_1": 0,
+      "wins3_2": 0,
+      "losses3_1_3_0": 0,
+      "losses2_3": 1,
+      "setsWon": 2,
+      "setsLost": 3,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.595Z"
+  },
+  {
+    "teamId": "chaumont-vc-a",
+    "name": "Chaumont VC A",
+    "seriesName": "Nationale 3 Heren B",
+    "ranking": {
+      "rank": "10a.",
+      "points": 0,
+      "matchesPlayed": 2,
+      "wins3_0_3_1": 0,
+      "wins3_2": 0,
+      "losses3_1_3_0": 2,
+      "losses2_3": 0,
+      "setsWon": 1,
+      "setsLost": 6,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.595Z"
+  },
+  {
+    "teamId": "bruxelles-est-vc-b",
+    "name": "Bruxelles Est VC B",
+    "seriesName": "Nationale 3 Heren B",
+    "ranking": {
+      "rank": "10b.",
+      "points": 0,
+      "matchesPlayed": 1,
+      "wins3_0_3_1": 0,
+      "wins3_2": 0,
+      "losses3_1_3_0": 1,
+      "losses2_3": 0,
+      "setsWon": 0,
+      "setsLost": 3,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.595Z"
+  },
+  {
+    "teamId": "ssj-hemelveerdegem-a",
+    "name": "SSJ Hemelveerdegem A",
+    "seriesName": "Nationale 3 Heren B",
+    "ranking": {
+      "rank": "10c.",
+      "points": 0,
+      "matchesPlayed": 1,
+      "wins3_0_3_1": 0,
+      "wins3_2": 0,
+      "losses3_1_3_0": 1,
+      "losses2_3": 0,
+      "setsWon": 0,
+      "setsLost": 3,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.595Z"
+  },
+  {
+    "teamId": "topsport-school-vilvoorde-b",
+    "name": "Topsport School Vilvoorde B",
+    "seriesName": "Nationale 3 Heren B",
+    "ranking": {
+      "rank": "10d.",
+      "points": 0,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 0,
+      "wins3_2": 0,
+      "losses3_1_3_0": 3,
+      "losses2_3": 0,
+      "setsWon": 0,
+      "setsLost": 9,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.595Z"
+  },
+  {
+    "teamId": "golazo-averbode-a",
+    "name": "Golazo Averbode A",
+    "seriesName": "Nationale 3 Heren C",
+    "ranking": {
+      "rank": "01.",
+      "points": 8,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 2,
+      "wins3_2": 1,
+      "losses3_1_3_0": 0,
+      "losses2_3": 0,
+      "setsWon": 9,
+      "setsLost": 2,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.596Z"
+  },
+  {
+    "teamId": "mendo-booischot-b",
+    "name": "Mendo Booischot B",
+    "seriesName": "Nationale 3 Heren C",
+    "ranking": {
+      "rank": "02a.",
+      "points": 7,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 1,
+      "wins3_2": 2,
+      "losses3_1_3_0": 0,
+      "losses2_3": 0,
+      "setsWon": 9,
+      "setsLost": 4,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.596Z"
+  },
+  {
+    "teamId": "vbt-machelen-a",
+    "name": "VBT Machelen A",
+    "seriesName": "Nationale 3 Heren C",
+    "ranking": {
+      "rank": "02b.",
+      "points": 7,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 2,
+      "wins3_2": 0,
+      "losses3_1_3_0": 0,
+      "losses2_3": 1,
+      "setsWon": 8,
+      "setsLost": 4,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.596Z"
+  },
+  {
+    "teamId": "b.v.c.-balen-a",
+    "name": "B.V.C. Balen A",
+    "seriesName": "Nationale 3 Heren C",
+    "ranking": {
+      "rank": "04a.",
+      "points": 6,
+      "matchesPlayed": 2,
+      "wins3_0_3_1": 2,
+      "wins3_2": 0,
+      "losses3_1_3_0": 0,
+      "losses2_3": 0,
+      "setsWon": 6,
+      "setsLost": 2,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.596Z"
+  },
+  {
+    "teamId": "servantes-volley-noorderkempen-b",
+    "name": "Servantes Volley Noorderkempen B",
+    "seriesName": "Nationale 3 Heren C",
+    "ranking": {
+      "rank": "04b.",
+      "points": 6,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 1,
+      "wins3_2": 1,
+      "losses3_1_3_0": 0,
+      "losses2_3": 1,
+      "setsWon": 8,
+      "setsLost": 6,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.596Z"
+  },
+  {
+    "teamId": "gimm-e-waasland-kruibeke-a",
+    "name": "Gimm-E Waasland Kruibeke A",
+    "seriesName": "Nationale 3 Heren C",
+    "ranking": {
+      "rank": "06.",
+      "points": 5,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 1,
+      "wins3_2": 1,
+      "losses3_1_3_0": 1,
+      "losses2_3": 0,
+      "setsWon": 7,
+      "setsLost": 6,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.597Z"
+  },
+  {
+    "teamId": "thuismakers-brabo-antwerp-vt-b",
+    "name": "Thuismakers Brabo Antwerp VT B",
+    "seriesName": "Nationale 3 Heren C",
+    "ranking": {
+      "rank": "07a.",
+      "points": 4,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 1,
+      "wins3_2": 0,
+      "losses3_1_3_0": 1,
+      "losses2_3": 1,
+      "setsWon": 6,
+      "setsLost": 6,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.597Z"
+  },
+  {
+    "teamId": "mendo-booischot-c",
+    "name": "Mendo Booischot C",
+    "seriesName": "Nationale 3 Heren C",
+    "ranking": {
+      "rank": "07b.",
+      "points": 4,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 1,
+      "wins3_2": 0,
+      "losses3_1_3_0": 1,
+      "losses2_3": 1,
+      "setsWon": 5,
+      "setsLost": 7,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.597Z"
+  },
+  {
+    "teamId": "arvoc-a",
+    "name": "Arvoc A",
+    "seriesName": "Nationale 3 Heren C",
+    "ranking": {
+      "rank": "09.",
+      "points": 2,
+      "matchesPlayed": 2,
+      "wins3_0_3_1": 0,
+      "wins3_2": 1,
+      "losses3_1_3_0": 1,
+      "losses2_3": 0,
+      "setsWon": 3,
+      "setsLost": 5,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.597Z"
+  },
+  {
+    "teamId": "kreg-rotselaar-a",
+    "name": "Kreg Rotselaar A",
+    "seriesName": "Nationale 3 Heren C",
+    "ranking": {
+      "rank": "10a.",
+      "points": 1,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 0,
+      "wins3_2": 0,
+      "losses3_1_3_0": 2,
+      "losses2_3": 1,
+      "setsWon": 3,
+      "setsLost": 9,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.597Z"
+  },
+  {
+    "teamId": "wolvertem-sporting-a",
+    "name": "Wolvertem Sporting A",
+    "seriesName": "Nationale 3 Heren C",
+    "ranking": {
+      "rank": "10b.",
+      "points": 1,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 0,
+      "wins3_2": 0,
+      "losses3_1_3_0": 2,
+      "losses2_3": 1,
+      "setsWon": 3,
+      "setsLost": 9,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.597Z"
+  },
+  {
+    "teamId": "hellvoc-hemiksem-schelle-b",
+    "name": "Hellvoc Hemiksem-Schelle B",
+    "seriesName": "Nationale 3 Heren C",
+    "ranking": {
+      "rank": "12.",
+      "points": 0,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 0,
+      "wins3_2": 0,
+      "losses3_1_3_0": 3,
+      "losses2_3": 0,
+      "setsWon": 2,
+      "setsLost": 9,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.597Z"
+  },
+  {
+    "teamId": "mavo-dilsen-stokkem-a",
+    "name": "Mavo Dilsen-Stokkem A",
+    "seriesName": "Nationale 3 Heren D",
+    "ranking": {
+      "rank": "01.",
+      "points": 9,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 3,
+      "wins3_2": 0,
+      "losses3_1_3_0": 0,
+      "losses2_3": 0,
+      "setsWon": 9,
+      "setsLost": 1,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.598Z"
+  },
+  {
+    "teamId": "waremme-volley-c",
+    "name": "Waremme Volley C",
+    "seriesName": "Nationale 3 Heren D",
+    "ranking": {
+      "rank": "02.",
+      "points": 7,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 1,
+      "wins3_2": 2,
+      "losses3_1_3_0": 0,
+      "losses2_3": 0,
+      "setsWon": 9,
+      "setsLost": 5,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.598Z"
+  },
+  {
+    "teamId": "volley-bouillon-a",
+    "name": "Volley Bouillon A",
+    "seriesName": "Nationale 3 Heren D",
+    "ranking": {
+      "rank": "03a.",
+      "points": 6,
+      "matchesPlayed": 2,
+      "wins3_0_3_1": 2,
+      "wins3_2": 0,
+      "losses3_1_3_0": 0,
+      "losses2_3": 0,
+      "setsWon": 6,
+      "setsLost": 0,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.598Z"
+  },
+  {
+    "teamId": "reno-energy-vb-esneux-b",
+    "name": "Reno Energy VB Esneux B",
+    "seriesName": "Nationale 3 Heren D",
+    "ranking": {
+      "rank": "03b.",
+      "points": 6,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 1,
+      "wins3_2": 1,
+      "losses3_1_3_0": 0,
+      "losses2_3": 1,
+      "setsWon": 8,
+      "setsLost": 5,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.598Z"
+  },
+  {
+    "teamId": "herstal-vbc-a",
+    "name": "Herstal VBC A",
+    "seriesName": "Nationale 3 Heren D",
+    "ranking": {
+      "rank": "05a.",
+      "points": 5,
+      "matchesPlayed": 2,
+      "wins3_0_3_1": 1,
+      "wins3_2": 1,
+      "losses3_1_3_0": 0,
+      "losses2_3": 0,
+      "setsWon": 6,
+      "setsLost": 3,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.598Z"
+  },
+  {
+    "teamId": "sporta-eupen-kettenis-a",
+    "name": "Sporta Eupen Kettenis A",
+    "seriesName": "Nationale 3 Heren D",
+    "ranking": {
+      "rank": "05b.",
+      "points": 5,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 1,
+      "wins3_2": 0,
+      "losses3_1_3_0": 0,
+      "losses2_3": 2,
+      "setsWon": 7,
+      "setsLost": 6,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.598Z"
+  },
+  {
+    "teamId": "st-jo-welkenraedt-a",
+    "name": "St-Jo Welkenraedt A",
+    "seriesName": "Nationale 3 Heren D",
+    "ranking": {
+      "rank": "07.",
+      "points": 4,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 1,
+      "wins3_2": 0,
+      "losses3_1_3_0": 1,
+      "losses2_3": 1,
+      "setsWon": 5,
+      "setsLost": 6,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.598Z"
+  },
+  {
+    "teamId": "lizards-lubbeek-leuven-a",
+    "name": "Lizards Lubbeek-Leuven A",
+    "seriesName": "Nationale 3 Heren D",
+    "ranking": {
+      "rank": "08a.",
+      "points": 3,
+      "matchesPlayed": 2,
+      "wins3_0_3_1": 1,
+      "wins3_2": 0,
+      "losses3_1_3_0": 1,
+      "losses2_3": 0,
+      "setsWon": 4,
+      "setsLost": 3,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.598Z"
+  },
+  {
+    "teamId": "franchimont-theux-a",
+    "name": "Franchimont Theux A",
+    "seriesName": "Nationale 3 Heren D",
+    "ranking": {
+      "rank": "08b.",
+      "points": 3,
+      "matchesPlayed": 2,
+      "wins3_0_3_1": 1,
+      "wins3_2": 0,
+      "losses3_1_3_0": 1,
+      "losses2_3": 0,
+      "setsWon": 3,
+      "setsLost": 4,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.598Z"
+  },
+  {
+    "teamId": "entente-vc-athus-messancy-a",
+    "name": "Entente VC Athus Messancy A",
+    "seriesName": "Nationale 3 Heren D",
+    "ranking": {
+      "rank": "10a.",
+      "points": 0,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 0,
+      "wins3_2": 0,
+      "losses3_1_3_0": 3,
+      "losses2_3": 0,
+      "setsWon": 2,
+      "setsLost": 9,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.598Z"
+  },
+  {
+    "teamId": "v.c.-helios-zonhoven-a",
+    "name": "V.C. Helios Zonhoven A",
+    "seriesName": "Nationale 3 Heren D",
+    "ranking": {
+      "rank": "10b.",
+      "points": 0,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 0,
+      "wins3_2": 0,
+      "losses3_1_3_0": 3,
+      "losses2_3": 0,
+      "setsWon": 1,
+      "setsLost": 9,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.598Z"
+  },
+  {
+    "teamId": "kvc-lensonline-genk-b",
+    "name": "KVC Lensonline Genk B",
+    "seriesName": "Nationale 3 Heren D",
+    "ranking": {
+      "rank": "10c.",
+      "points": 0,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 0,
+      "wins3_2": 0,
+      "losses3_1_3_0": 3,
+      "losses2_3": 0,
+      "setsWon": 0,
+      "setsLost": 9,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.598Z"
+  },
+  {
+    "teamId": "stalvoc-allimex-beverlo-a",
+    "name": "Stalvoc Allimex Beverlo A",
+    "seriesName": "Nationale 1 Dames",
+    "ranking": {
+      "rank": "01.",
+      "points": 7,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 2,
+      "wins3_2": 0,
+      "losses3_1_3_0": 0,
+      "losses2_3": 1,
+      "setsWon": 8,
+      "setsLost": 4,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.599Z"
+  },
+  {
+    "teamId": "limal-ottignies-smashing-a",
+    "name": "Limal Ottignies Smashing A",
+    "seriesName": "Nationale 1 Dames",
+    "ranking": {
+      "rank": "02a.",
+      "points": 6,
+      "matchesPlayed": 2,
+      "wins3_0_3_1": 2,
+      "wins3_2": 0,
+      "losses3_1_3_0": 0,
+      "losses2_3": 0,
+      "setsWon": 6,
+      "setsLost": 1,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.599Z"
+  },
+  {
+    "teamId": "hvc-helchteren-a",
+    "name": "HVC Helchteren A",
+    "seriesName": "Nationale 1 Dames",
+    "ranking": {
+      "rank": "02b.",
+      "points": 6,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 2,
+      "wins3_2": 0,
+      "losses3_1_3_0": 1,
+      "losses2_3": 0,
+      "setsWon": 7,
+      "setsLost": 3,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.599Z"
+  },
+  {
+    "teamId": "grinta-lint-a",
+    "name": "Grinta Lint A",
+    "seriesName": "Nationale 1 Dames",
+    "ranking": {
+      "rank": "02c.",
+      "points": 6,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 1,
+      "wins3_2": 1,
+      "losses3_1_3_0": 0,
+      "losses2_3": 1,
+      "setsWon": 8,
+      "setsLost": 5,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.599Z"
+  },
+  {
+    "teamId": "darta-bevo-roeselare-b",
+    "name": "Darta Bevo Roeselare B",
+    "seriesName": "Nationale 1 Dames",
+    "ranking": {
+      "rank": "05a.",
+      "points": 5,
+      "matchesPlayed": 2,
+      "wins3_0_3_1": 1,
+      "wins3_2": 1,
+      "losses3_1_3_0": 0,
+      "losses2_3": 0,
+      "setsWon": 6,
+      "setsLost": 3,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.599Z"
+  },
+  {
+    "teamId": "volley-haasrode-leuven-a",
+    "name": "Volley Haasrode Leuven A",
+    "seriesName": "Nationale 1 Dames",
+    "ranking": {
+      "rank": "05b.",
+      "points": 5,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 1,
+      "wins3_2": 1,
+      "losses3_1_3_0": 1,
+      "losses2_3": 0,
+      "setsWon": 6,
+      "setsLost": 6,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.599Z"
+  },
+  {
+    "teamId": "vamos-stekene---sint-gillis-waas-a",
+    "name": "Vamos Stekene - Sint-Gillis-Waas A",
+    "seriesName": "Nationale 1 Dames",
+    "ranking": {
+      "rank": "07.",
+      "points": 4,
+      "matchesPlayed": 2,
+      "wins3_0_3_1": 1,
+      "wins3_2": 0,
+      "losses3_1_3_0": 0,
+      "losses2_3": 1,
+      "setsWon": 5,
+      "setsLost": 3,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.600Z"
+  },
+  {
+    "teamId": "wevoc-wellen-a",
+    "name": "Wevoc Wellen A",
+    "seriesName": "Nationale 1 Dames",
+    "ranking": {
+      "rank": "08a.",
+      "points": 3,
+      "matchesPlayed": 2,
+      "wins3_0_3_1": 1,
+      "wins3_2": 0,
+      "losses3_1_3_0": 1,
+      "losses2_3": 0,
+      "setsWon": 4,
+      "setsLost": 4,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.600Z"
+  },
+  {
+    "teamId": "fixit-volley-kalmthout-a",
+    "name": "Fixit Volley Kalmthout A",
+    "seriesName": "Nationale 1 Dames",
+    "ranking": {
+      "rank": "08b.",
+      "points": 3,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 1,
+      "wins3_2": 0,
+      "losses3_1_3_0": 2,
+      "losses2_3": 0,
+      "setsWon": 4,
+      "setsLost": 7,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.600Z"
+  },
+  {
+    "teamId": "topsport-school-vilvoorde-a",
+    "name": "Topsport School Vilvoorde A",
+    "seriesName": "Nationale 1 Dames",
+    "ranking": {
+      "rank": "10.",
+      "points": 2,
+      "matchesPlayed": 2,
+      "wins3_0_3_1": 0,
+      "wins3_2": 1,
+      "losses3_1_3_0": 1,
+      "losses2_3": 0,
+      "setsWon": 4,
+      "setsLost": 5,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.600Z"
+  },
+  {
+    "teamId": "hellvoc-hemiksem-schelle-a",
+    "name": "Hellvoc Hemiksem-Schelle A",
+    "seriesName": "Nationale 1 Dames",
+    "ranking": {
+      "rank": "11.",
+      "points": 1,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 0,
+      "wins3_2": 0,
+      "losses3_1_3_0": 2,
+      "losses2_3": 1,
+      "setsWon": 3,
+      "setsLost": 9,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.600Z"
+  },
+  {
+    "teamId": "datovoc-tongeren-a",
+    "name": "Datovoc Tongeren A",
+    "seriesName": "Nationale 1 Dames",
+    "ranking": {
+      "rank": "12a.",
+      "points": 0,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 0,
+      "wins3_2": 0,
+      "losses3_1_3_0": 3,
+      "losses2_3": 0,
+      "setsWon": 1,
+      "setsLost": 9,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.600Z"
+  },
+  {
+    "teamId": "waremme-volley-a",
+    "name": "Waremme Volley A",
+    "seriesName": "Nationale 1 Dames",
+    "ranking": {
+      "rank": "12b.",
+      "points": 0,
+      "matchesPlayed": 1,
+      "wins3_0_3_1": 0,
+      "wins3_2": 0,
+      "losses3_1_3_0": 1,
+      "losses2_3": 0,
+      "setsWon": 0,
+      "setsLost": 3,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.600Z"
+  },
+  {
+    "teamId": "thuismakers-brabo-antwerp-vt-b",
+    "name": "Thuismakers Brabo Antwerp VT B",
+    "seriesName": "Nationale 2 Dames A",
+    "ranking": {
+      "rank": "01.",
+      "points": 9,
+      "matchesPlayed": 4,
+      "wins3_0_3_1": 1,
+      "wins3_2": 3,
+      "losses3_1_3_0": 0,
+      "losses2_3": 0,
+      "setsWon": 12,
+      "setsLost": 6,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.601Z"
+  },
+  {
+    "teamId": "darta-bevo-roeselare-c",
+    "name": "Darta Bevo Roeselare C",
+    "seriesName": "Nationale 2 Dames A",
+    "ranking": {
+      "rank": "02.",
+      "points": 8,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 2,
+      "wins3_2": 1,
+      "losses3_1_3_0": 0,
+      "losses2_3": 0,
+      "setsWon": 9,
+      "setsLost": 2,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.601Z"
+  },
+  {
+    "teamId": "volleyteam-real-wetteren-a",
+    "name": "Volleyteam Real Wetteren A",
+    "seriesName": "Nationale 2 Dames A",
+    "ranking": {
+      "rank": "03a.",
+      "points": 7,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 2,
+      "wins3_2": 0,
+      "losses3_1_3_0": 0,
+      "losses2_3": 1,
+      "setsWon": 8,
+      "setsLost": 3,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.601Z"
+  },
+  {
+    "teamId": "vkt-torhout-a",
+    "name": "VKt Torhout A",
+    "seriesName": "Nationale 2 Dames A",
+    "ranking": {
+      "rank": "03b.",
+      "points": 7,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 2,
+      "wins3_2": 0,
+      "losses3_1_3_0": 0,
+      "losses2_3": 1,
+      "setsWon": 8,
+      "setsLost": 5,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.601Z"
+  },
+  {
+    "teamId": "limal-ottignies-smashing-b",
+    "name": "Limal Ottignies Smashing B",
+    "seriesName": "Nationale 2 Dames A",
+    "ranking": {
+      "rank": "05.",
+      "points": 5,
+      "matchesPlayed": 2,
+      "wins3_0_3_1": 1,
+      "wins3_2": 1,
+      "losses3_1_3_0": 0,
+      "losses2_3": 0,
+      "setsWon": 6,
+      "setsLost": 3,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.601Z"
+  },
+  {
+    "teamId": "koninklijke-msiks-blaasveld-vc-a",
+    "name": "Koninklijke msiks Blaasveld VC A",
+    "seriesName": "Nationale 2 Dames A",
+    "ranking": {
+      "rank": "06.",
+      "points": 4,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 1,
+      "wins3_2": 0,
+      "losses3_1_3_0": 1,
+      "losses2_3": 1,
+      "setsWon": 6,
+      "setsLost": 6,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.601Z"
+  },
+  {
+    "teamId": "vlamvo-vlamertinge-a",
+    "name": "Vlamvo Vlamertinge A",
+    "seriesName": "Nationale 2 Dames A",
+    "ranking": {
+      "rank": "07a.",
+      "points": 3,
+      "matchesPlayed": 2,
+      "wins3_0_3_1": 1,
+      "wins3_2": 0,
+      "losses3_1_3_0": 1,
+      "losses2_3": 0,
+      "setsWon": 3,
+      "setsLost": 3,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.601Z"
+  },
+  {
+    "teamId": "mortsel-volley-antwerpen--a",
+    "name": "Mortsel Volley Antwerpen  A",
+    "seriesName": "Nationale 2 Dames A",
+    "ranking": {
+      "rank": "07b.",
+      "points": 3,
+      "matchesPlayed": 2,
+      "wins3_0_3_1": 1,
+      "wins3_2": 0,
+      "losses3_1_3_0": 1,
+      "losses2_3": 0,
+      "setsWon": 3,
+      "setsLost": 4,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.601Z"
+  },
+  {
+    "teamId": "vc-hebo-borsbeke-herzele-a",
+    "name": "VC Hebo Borsbeke-Herzele A",
+    "seriesName": "Nationale 2 Dames A",
+    "ranking": {
+      "rank": "07c.",
+      "points": 3,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 1,
+      "wins3_2": 0,
+      "losses3_1_3_0": 2,
+      "losses2_3": 0,
+      "setsWon": 4,
+      "setsLost": 6,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.601Z"
+  },
+  {
+    "teamId": "forza-evo-volley-oudenaarde-a",
+    "name": "Forza Evo Volley Oudenaarde A",
+    "seriesName": "Nationale 2 Dames A",
+    "ranking": {
+      "rank": "10a.",
+      "points": 2,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 0,
+      "wins3_2": 1,
+      "losses3_1_3_0": 2,
+      "losses2_3": 0,
+      "setsWon": 4,
+      "setsLost": 8,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.601Z"
+  },
+  {
+    "teamId": "capitalatwork-tchalou-volley-b",
+    "name": "CapitalAtWork Tchalou Volley B",
+    "seriesName": "Nationale 2 Dames A",
+    "ranking": {
+      "rank": "10b.",
+      "points": 2,
+      "matchesPlayed": 2,
+      "wins3_0_3_1": 0,
+      "wins3_2": 0,
+      "losses3_1_3_0": 0,
+      "losses2_3": 2,
+      "setsWon": 4,
+      "setsLost": 6,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.601Z"
+  },
+  {
+    "teamId": "css-outdoor-living-mevoc-meerbeke-a",
+    "name": "CSS Outdoor Living Mevoc Meerbeke A",
+    "seriesName": "Nationale 2 Dames A",
+    "ranking": {
+      "rank": "12.",
+      "points": 1,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 0,
+      "wins3_2": 0,
+      "losses3_1_3_0": 2,
+      "losses2_3": 1,
+      "setsWon": 2,
+      "setsLost": 9,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.601Z"
+  },
+  {
+    "teamId": "topsport-school-vilvoorde-b",
+    "name": "Topsport School Vilvoorde B",
+    "seriesName": "Nationale 2 Dames A",
+    "ranking": {
+      "rank": "13.",
+      "points": 0,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 0,
+      "wins3_2": 0,
+      "losses3_1_3_0": 3,
+      "losses2_3": 0,
+      "setsWon": 1,
+      "setsLost": 9,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.601Z"
+  },
+  {
+    "teamId": "huyzen-olvoc-olen-a",
+    "name": "Huyzen Olvoc Olen A",
+    "seriesName": "Nationale 2 Dames B",
+    "ranking": {
+      "rank": "01a.",
+      "points": 7,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 2,
+      "wins3_2": 0,
+      "losses3_1_3_0": 0,
+      "losses2_3": 1,
+      "setsWon": 8,
+      "setsLost": 4,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.602Z"
+  },
+  {
+    "teamId": "kvc-zoersel-a",
+    "name": "KVC Zoersel A",
+    "seriesName": "Nationale 2 Dames B",
+    "ranking": {
+      "rank": "01b.",
+      "points": 7,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 2,
+      "wins3_2": 0,
+      "losses3_1_3_0": 0,
+      "losses2_3": 1,
+      "setsWon": 8,
+      "setsLost": 4,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.602Z"
+  },
+  {
+    "teamId": "tamera-lummen-a",
+    "name": "Tamera Lummen A",
+    "seriesName": "Nationale 2 Dames B",
+    "ranking": {
+      "rank": "03a.",
+      "points": 6,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 0,
+      "wins3_2": 3,
+      "losses3_1_3_0": 0,
+      "losses2_3": 0,
+      "setsWon": 9,
+      "setsLost": 6,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.602Z"
+  },
+  {
+    "teamId": "jeval-alken-a",
+    "name": "Jeval Alken A",
+    "seriesName": "Nationale 2 Dames B",
+    "ranking": {
+      "rank": "03b.",
+      "points": 6,
+      "matchesPlayed": 2,
+      "wins3_0_3_1": 2,
+      "wins3_2": 0,
+      "losses3_1_3_0": 0,
+      "losses2_3": 0,
+      "setsWon": 6,
+      "setsLost": 0,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.602Z"
+  },
+  {
+    "teamId": "fixit-volley-kalmthout-b",
+    "name": "Fixit Volley Kalmthout B",
+    "seriesName": "Nationale 2 Dames B",
+    "ranking": {
+      "rank": "03c.",
+      "points": 6,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 1,
+      "wins3_2": 1,
+      "losses3_1_3_0": 0,
+      "losses2_3": 1,
+      "setsWon": 8,
+      "setsLost": 5,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.602Z"
+  },
+  {
+    "teamId": "bovoc-bouwel-a",
+    "name": "Bovoc Bouwel A",
+    "seriesName": "Nationale 2 Dames B",
+    "ranking": {
+      "rank": "03d.",
+      "points": 6,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 2,
+      "wins3_2": 0,
+      "losses3_1_3_0": 1,
+      "losses2_3": 0,
+      "setsWon": 7,
+      "setsLost": 5,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.602Z"
+  },
+  {
+    "teamId": "kvc-lensonline-genk-a",
+    "name": "KVC Lensonline Genk A",
+    "seriesName": "Nationale 2 Dames B",
+    "ranking": {
+      "rank": "07.",
+      "points": 4,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 0,
+      "wins3_2": 1,
+      "losses3_1_3_0": 0,
+      "losses2_3": 2,
+      "setsWon": 7,
+      "setsLost": 8,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.603Z"
+  },
+  {
+    "teamId": "whyzzle-dvh-hasselt",
+    "name": "Whyzzle DVH Hasselt",
+    "seriesName": "Nationale 2 Dames B",
+    "ranking": {
+      "rank": "08.",
+      "points": 3,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 1,
+      "wins3_2": 0,
+      "losses3_1_3_0": 2,
+      "losses2_3": 0,
+      "setsWon": 5,
+      "setsLost": 7,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.603Z"
+  },
+  {
+    "teamId": "velvoc-veltem-beisem-a",
+    "name": "Velvoc Veltem-Beisem A",
+    "seriesName": "Nationale 2 Dames B",
+    "ranking": {
+      "rank": "09.",
+      "points": 2,
+      "matchesPlayed": 2,
+      "wins3_0_3_1": 0,
+      "wins3_2": 1,
+      "losses3_1_3_0": 1,
+      "losses2_3": 0,
+      "setsWon": 4,
+      "setsLost": 5,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.603Z"
+  },
+  {
+    "teamId": "chaumont-vc-a",
+    "name": "Chaumont VC A",
+    "seriesName": "Nationale 2 Dames B",
+    "ranking": {
+      "rank": "10.",
+      "points": 1,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 0,
+      "wins3_2": 0,
+      "losses3_1_3_0": 2,
+      "losses2_3": 1,
+      "setsWon": 2,
+      "setsLost": 9,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.603Z"
+  },
+  {
+    "teamId": "servantes-volley-noorderkempen-b",
+    "name": "Servantes Volley Noorderkempen B",
+    "seriesName": "Nationale 2 Dames B",
+    "ranking": {
+      "rank": "11a.",
+      "points": 0,
+      "matchesPlayed": 2,
+      "wins3_0_3_1": 0,
+      "wins3_2": 0,
+      "losses3_1_3_0": 2,
+      "losses2_3": 0,
+      "setsWon": 1,
+      "setsLost": 6,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.603Z"
+  },
+  {
+    "teamId": "vbc-zandhoven-a",
+    "name": "VBC Zandhoven A",
+    "seriesName": "Nationale 2 Dames B",
+    "ranking": {
+      "rank": "11b.",
+      "points": 0,
+      "matchesPlayed": 2,
+      "wins3_0_3_1": 0,
+      "wins3_2": 0,
+      "losses3_1_3_0": 2,
+      "losses2_3": 0,
+      "setsWon": 0,
+      "setsLost": 6,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.603Z"
+  },
+  {
+    "teamId": "damesvolley-waregem-a",
+    "name": "Damesvolley Waregem A",
+    "seriesName": "Nationale 3 Dames A",
+    "ranking": {
+      "rank": "01.",
+      "points": 9,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 3,
+      "wins3_2": 0,
+      "losses3_1_3_0": 0,
+      "losses2_3": 0,
+      "setsWon": 9,
+      "setsLost": 1,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.604Z"
+  },
+  {
+    "teamId": "darta-bevo-roeselare-d",
+    "name": "Darta Bevo Roeselare D",
+    "seriesName": "Nationale 3 Dames A",
+    "ranking": {
+      "rank": "02.",
+      "points": 7,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 2,
+      "wins3_2": 0,
+      "losses3_1_3_0": 0,
+      "losses2_3": 1,
+      "setsWon": 8,
+      "setsLost": 3,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.604Z"
+  },
+  {
+    "teamId": "vc-wivo-wingene-a",
+    "name": "VC Wivo Wingene A",
+    "seriesName": "Nationale 3 Dames A",
+    "ranking": {
+      "rank": "03a.",
+      "points": 6,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 2,
+      "wins3_2": 0,
+      "losses3_1_3_0": 1,
+      "losses2_3": 0,
+      "setsWon": 6,
+      "setsLost": 3,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.604Z"
+  },
+  {
+    "teamId": "soncotra-poperinge-a",
+    "name": "Soncotra Poperinge A",
+    "seriesName": "Nationale 3 Dames A",
+    "ranking": {
+      "rank": "03b.",
+      "points": 6,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 2,
+      "wins3_2": 0,
+      "losses3_1_3_0": 1,
+      "losses2_3": 0,
+      "setsWon": 6,
+      "setsLost": 5,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.604Z"
+  },
+  {
+    "teamId": "elckerlyc--zwevezele-a",
+    "name": "Elckerlyc  Zwevezele A",
+    "seriesName": "Nationale 3 Dames A",
+    "ranking": {
+      "rank": "05a.",
+      "points": 5,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 1,
+      "wins3_2": 1,
+      "losses3_1_3_0": 1,
+      "losses2_3": 0,
+      "setsWon": 6,
+      "setsLost": 5,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.604Z"
+  },
+  {
+    "teamId": "damesvolley-dok-noord-gent-b",
+    "name": "Damesvolley Dok Noord Gent B",
+    "seriesName": "Nationale 3 Dames A",
+    "ranking": {
+      "rank": "05b.",
+      "points": 5,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 1,
+      "wins3_2": 1,
+      "losses3_1_3_0": 1,
+      "losses2_3": 0,
+      "setsWon": 6,
+      "setsLost": 5,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.604Z"
+  },
+  {
+    "teamId": "vc-oudegem-b",
+    "name": "VC Oudegem B",
+    "seriesName": "Nationale 3 Dames A",
+    "ranking": {
+      "rank": "07a.",
+      "points": 3,
+      "matchesPlayed": 2,
+      "wins3_0_3_1": 0,
+      "wins3_2": 1,
+      "losses3_1_3_0": 0,
+      "losses2_3": 1,
+      "setsWon": 5,
+      "setsLost": 5,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.604Z"
+  },
+  {
+    "teamId": "tievolley-tielt-a",
+    "name": "Tievolley Tielt A",
+    "seriesName": "Nationale 3 Dames A",
+    "ranking": {
+      "rank": "07b.",
+      "points": 3,
+      "matchesPlayed": 2,
+      "wins3_0_3_1": 1,
+      "wins3_2": 0,
+      "losses3_1_3_0": 1,
+      "losses2_3": 0,
+      "setsWon": 3,
+      "setsLost": 3,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.604Z"
+  },
+  {
+    "teamId": "tent-events-eevoc-ertvelde-evergem-a",
+    "name": "Tent-Events Eevoc Ertvelde-Evergem A",
+    "seriesName": "Nationale 3 Dames A",
+    "ranking": {
+      "rank": "07c.",
+      "points": 3,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 1,
+      "wins3_2": 0,
+      "losses3_1_3_0": 2,
+      "losses2_3": 0,
+      "setsWon": 4,
+      "setsLost": 6,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.604Z"
+  },
+  {
+    "teamId": "avanti-aalter-a",
+    "name": "Avanti Aalter A",
+    "seriesName": "Nationale 3 Dames A",
+    "ranking": {
+      "rank": "07d.",
+      "points": 3,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 1,
+      "wins3_2": 0,
+      "losses3_1_3_0": 2,
+      "losses2_3": 0,
+      "setsWon": 4,
+      "setsLost": 7,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.604Z"
+  },
+  {
+    "teamId": "jtv-dero-zele---berlare-a",
+    "name": "JTV Dero Zele - Berlare A",
+    "seriesName": "Nationale 3 Dames A",
+    "ranking": {
+      "rank": "11.",
+      "points": 1,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 0,
+      "wins3_2": 0,
+      "losses3_1_3_0": 2,
+      "losses2_3": 1,
+      "setsWon": 4,
+      "setsLost": 9,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.604Z"
+  },
+  {
+    "teamId": "vc-hebo-borsbeke-herzele-b",
+    "name": "VC Hebo Borsbeke-Herzele B",
+    "seriesName": "Nationale 3 Dames A",
+    "ranking": {
+      "rank": "12.",
+      "points": 0,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 0,
+      "wins3_2": 0,
+      "losses3_1_3_0": 3,
+      "losses2_3": 0,
+      "setsWon": 0,
+      "setsLost": 9,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.604Z"
+  },
+  {
+    "teamId": "bw-nivelles-volley-a",
+    "name": "BW Nivelles Volley A",
+    "seriesName": "Nationale 3 Dames B",
+    "ranking": {
+      "rank": "01.",
+      "points": 7,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 1,
+      "wins3_2": 2,
+      "losses3_1_3_0": 0,
+      "losses2_3": 0,
+      "setsWon": 9,
+      "setsLost": 4,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.605Z"
+  },
+  {
+    "teamId": "capitalatwork-tchalou-volley-c",
+    "name": "CapitalAtWork Tchalou Volley C",
+    "seriesName": "Nationale 3 Dames B",
+    "ranking": {
+      "rank": "02a.",
+      "points": 6,
+      "matchesPlayed": 2,
+      "wins3_0_3_1": 2,
+      "wins3_2": 0,
+      "losses3_1_3_0": 0,
+      "losses2_3": 0,
+      "setsWon": 6,
+      "setsLost": 1,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.605Z"
+  },
+  {
+    "teamId": "chaumont-vc-c",
+    "name": "Chaumont VC C",
+    "seriesName": "Nationale 3 Dames B",
+    "ranking": {
+      "rank": "02b.",
+      "points": 6,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 2,
+      "wins3_2": 0,
+      "losses3_1_3_0": 1,
+      "losses2_3": 0,
+      "setsWon": 7,
+      "setsLost": 4,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.605Z"
+  },
+  {
+    "teamId": "kruikenburg-ternat-a",
+    "name": "Kruikenburg Ternat A",
+    "seriesName": "Nationale 3 Dames B",
+    "ranking": {
+      "rank": "02c.",
+      "points": 6,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 2,
+      "wins3_2": 0,
+      "losses3_1_3_0": 1,
+      "losses2_3": 0,
+      "setsWon": 7,
+      "setsLost": 4,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.605Z"
+  },
+  {
+    "teamId": "ixelles-volley-a",
+    "name": "Ixelles Volley A",
+    "seriesName": "Nationale 3 Dames B",
+    "ranking": {
+      "rank": "05.",
+      "points": 5,
+      "matchesPlayed": 2,
+      "wins3_0_3_1": 1,
+      "wins3_2": 1,
+      "losses3_1_3_0": 0,
+      "losses2_3": 0,
+      "setsWon": 6,
+      "setsLost": 3,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.606Z"
+  },
+  {
+    "teamId": "vc-lennik-a",
+    "name": "VC Lennik A",
+    "seriesName": "Nationale 3 Dames B",
+    "ranking": {
+      "rank": "06a.",
+      "points": 3,
+      "matchesPlayed": 2,
+      "wins3_0_3_1": 1,
+      "wins3_2": 0,
+      "losses3_1_3_0": 1,
+      "losses2_3": 0,
+      "setsWon": 4,
+      "setsLost": 3,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.606Z"
+  },
+  {
+    "teamId": "volley-haasrode-leuven-b",
+    "name": "Volley Haasrode Leuven B",
+    "seriesName": "Nationale 3 Dames B",
+    "ranking": {
+      "rank": "06b.",
+      "points": 3,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 1,
+      "wins3_2": 0,
+      "losses3_1_3_0": 2,
+      "losses2_3": 0,
+      "setsWon": 4,
+      "setsLost": 6,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.606Z"
+  },
+  {
+    "teamId": "chaumont-vc-b",
+    "name": "Chaumont VC B",
+    "seriesName": "Nationale 3 Dames B",
+    "ranking": {
+      "rank": "08a.",
+      "points": 2,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 0,
+      "wins3_2": 1,
+      "losses3_1_3_0": 2,
+      "losses2_3": 0,
+      "setsWon": 3,
+      "setsLost": 8,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.606Z"
+  },
+  {
+    "teamId": "bruxelles-est-vc-a",
+    "name": "Bruxelles Est VC A",
+    "seriesName": "Nationale 3 Dames B",
+    "ranking": {
+      "rank": "08b.",
+      "points": 2,
+      "matchesPlayed": 2,
+      "wins3_0_3_1": 0,
+      "wins3_2": 0,
+      "losses3_1_3_0": 0,
+      "losses2_3": 2,
+      "setsWon": 4,
+      "setsLost": 6,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.606Z"
+  },
+  {
+    "teamId": "es-charleroi-volley-b",
+    "name": "ES Charleroi Volley B",
+    "seriesName": "Nationale 3 Dames B",
+    "ranking": {
+      "rank": "10a.",
+      "points": 1,
+      "matchesPlayed": 2,
+      "wins3_0_3_1": 0,
+      "wins3_2": 0,
+      "losses3_1_3_0": 1,
+      "losses2_3": 1,
+      "setsWon": 2,
+      "setsLost": 6,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.606Z"
+  },
+  {
+    "teamId": "volley-schepdaal-a",
+    "name": "Volley Schepdaal A",
+    "seriesName": "Nationale 3 Dames B",
+    "ranking": {
+      "rank": "10b.",
+      "points": 1,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 0,
+      "wins3_2": 0,
+      "losses3_1_3_0": 2,
+      "losses2_3": 1,
+      "setsWon": 2,
+      "setsLost": 9,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.606Z"
+  },
+  {
+    "teamId": "binchois-vc-a",
+    "name": "Binchois VC A",
+    "seriesName": "Nationale 3 Dames B",
+    "ranking": {
+      "rank": "12.",
+      "points": 0,
+      "matchesPlayed": 0,
+      "wins3_0_3_1": 0,
+      "wins3_2": 0,
+      "losses3_1_3_0": 0,
+      "losses2_3": 0,
+      "setsWon": 0,
+      "setsLost": 0,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.606Z"
+  },
+  {
+    "teamId": "noust-spinley-dessel-a",
+    "name": "Noust Spinley Dessel A",
+    "seriesName": "Nationale 3 Dames C",
+    "ranking": {
+      "rank": "01a.",
+      "points": 9,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 3,
+      "wins3_2": 0,
+      "losses3_1_3_0": 0,
+      "losses2_3": 0,
+      "setsWon": 9,
+      "setsLost": 2,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.616Z"
+  },
+  {
+    "teamId": "volley-haasrode-leuven-c",
+    "name": "Volley Haasrode Leuven C",
+    "seriesName": "Nationale 3 Dames C",
+    "ranking": {
+      "rank": "01b.",
+      "points": 9,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 3,
+      "wins3_2": 0,
+      "losses3_1_3_0": 0,
+      "losses2_3": 0,
+      "setsWon": 9,
+      "setsLost": 2,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.616Z"
+  },
+  {
+    "teamId": "fh-nijlen-a",
+    "name": "FH Nijlen A",
+    "seriesName": "Nationale 3 Dames C",
+    "ranking": {
+      "rank": "03a.",
+      "points": 6,
+      "matchesPlayed": 2,
+      "wins3_0_3_1": 2,
+      "wins3_2": 0,
+      "losses3_1_3_0": 0,
+      "losses2_3": 0,
+      "setsWon": 6,
+      "setsLost": 1,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.616Z"
+  },
+  {
+    "teamId": "mendo-dames-booischot-a",
+    "name": "Mendo Dames Booischot A",
+    "seriesName": "Nationale 3 Dames C",
+    "ranking": {
+      "rank": "03b.",
+      "points": 6,
+      "matchesPlayed": 2,
+      "wins3_0_3_1": 2,
+      "wins3_2": 0,
+      "losses3_1_3_0": 0,
+      "losses2_3": 0,
+      "setsWon": 6,
+      "setsLost": 1,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.616Z"
+  },
+  {
+    "teamId": "kwadro-amigos-sint-antonius-zoersel-b",
+    "name": "KwadrO Amigos Sint-Antonius Zoersel B",
+    "seriesName": "Nationale 3 Dames C",
+    "ranking": {
+      "rank": "03c.",
+      "points": 6,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 2,
+      "wins3_2": 0,
+      "losses3_1_3_0": 1,
+      "losses2_3": 0,
+      "setsWon": 6,
+      "setsLost": 3,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.616Z"
+  },
+  {
+    "teamId": "geel-zwart-wijnegem-a",
+    "name": "Geel Zwart Wijnegem A",
+    "seriesName": "Nationale 3 Dames C",
+    "ranking": {
+      "rank": "06a.",
+      "points": 3,
+      "matchesPlayed": 2,
+      "wins3_0_3_1": 1,
+      "wins3_2": 0,
+      "losses3_1_3_0": 1,
+      "losses2_3": 0,
+      "setsWon": 4,
+      "setsLost": 3,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.616Z"
+  },
+  {
+    "teamId": "vst-lions-groot-turnhout-a",
+    "name": "VST Lions Groot-Turnhout A",
+    "seriesName": "Nationale 3 Dames C",
+    "ranking": {
+      "rank": "06b.",
+      "points": 3,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 1,
+      "wins3_2": 0,
+      "losses3_1_3_0": 2,
+      "losses2_3": 0,
+      "setsWon": 4,
+      "setsLost": 6,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.616Z"
+  },
+  {
+    "teamId": "vbc-zandhoven-b",
+    "name": "VBC Zandhoven B",
+    "seriesName": "Nationale 3 Dames C",
+    "ranking": {
+      "rank": "06c.",
+      "points": 3,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 1,
+      "wins3_2": 0,
+      "losses3_1_3_0": 2,
+      "losses2_3": 0,
+      "setsWon": 4,
+      "setsLost": 7,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.616Z"
+  },
+  {
+    "teamId": "mavoc-mechelen-a",
+    "name": "Mavoc-Mechelen A",
+    "seriesName": "Nationale 3 Dames C",
+    "ranking": {
+      "rank": "09a.",
+      "points": 0,
+      "matchesPlayed": 2,
+      "wins3_0_3_1": 0,
+      "wins3_2": 0,
+      "losses3_1_3_0": 2,
+      "losses2_3": 0,
+      "setsWon": 2,
+      "setsLost": 6,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.616Z"
+  },
+  {
+    "teamId": "berg-op-wijgmaal-a",
+    "name": "Berg-op Wijgmaal A",
+    "seriesName": "Nationale 3 Dames C",
+    "ranking": {
+      "rank": "09b.",
+      "points": 0,
+      "matchesPlayed": 2,
+      "wins3_0_3_1": 0,
+      "wins3_2": 0,
+      "losses3_1_3_0": 2,
+      "losses2_3": 0,
+      "setsWon": 1,
+      "setsLost": 6,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.616Z"
+  },
+  {
+    "teamId": "nidak-nieuwkerken-a",
+    "name": "Nidak Nieuwkerken A",
+    "seriesName": "Nationale 3 Dames C",
+    "ranking": {
+      "rank": "09c.",
+      "points": 0,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 0,
+      "wins3_2": 0,
+      "losses3_1_3_0": 3,
+      "losses2_3": 0,
+      "setsWon": 1,
+      "setsLost": 9,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.616Z"
+  },
+  {
+    "teamId": "lizards-lubbeek-leuven-a",
+    "name": "Lizards Lubbeek-Leuven A",
+    "seriesName": "Nationale 3 Dames C",
+    "ranking": {
+      "rank": "09d.",
+      "points": 0,
+      "matchesPlayed": 2,
+      "wins3_0_3_1": 0,
+      "wins3_2": 0,
+      "losses3_1_3_0": 2,
+      "losses2_3": 0,
+      "setsWon": 0,
+      "setsLost": 6,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.616Z"
+  },
+  {
+    "teamId": "koninklijke-vc-sparvoc-lanaken-briegden-a",
+    "name": "Koninklijke VC Sparvoc Lanaken-Briegden A",
+    "seriesName": "Nationale 3 Dames D",
+    "ranking": {
+      "rank": "01a.",
+      "points": 9,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 3,
+      "wins3_2": 0,
+      "losses3_1_3_0": 0,
+      "losses2_3": 0,
+      "setsWon": 9,
+      "setsLost": 0,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.618Z"
+  },
+  {
+    "teamId": "vzw-schovoc-beverst-a",
+    "name": "VZW Schovoc Beverst A",
+    "seriesName": "Nationale 3 Dames D",
+    "ranking": {
+      "rank": "01b.",
+      "points": 9,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 3,
+      "wins3_2": 0,
+      "losses3_1_3_0": 0,
+      "losses2_3": 0,
+      "setsWon": 9,
+      "setsLost": 0,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.618Z"
+  },
+  {
+    "teamId": "lvt-as-van-dommelen-vastgoed-a",
+    "name": "LVT As Van Dommelen Vastgoed A",
+    "seriesName": "Nationale 3 Dames D",
+    "ranking": {
+      "rank": "01c.",
+      "points": 9,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 3,
+      "wins3_2": 0,
+      "losses3_1_3_0": 0,
+      "losses2_3": 0,
+      "setsWon": 9,
+      "setsLost": 1,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.618Z"
+  },
+  {
+    "teamId": "jeval-alken-b",
+    "name": "Jeval Alken B",
+    "seriesName": "Nationale 3 Dames D",
+    "ranking": {
+      "rank": "01d.",
+      "points": 9,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 3,
+      "wins3_2": 0,
+      "losses3_1_3_0": 0,
+      "losses2_3": 0,
+      "setsWon": 9,
+      "setsLost": 2,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.618Z"
+  },
+  {
+    "teamId": "roveka-stevoort-a",
+    "name": "Roveka Stevoort A",
+    "seriesName": "Nationale 3 Dames D",
+    "ranking": {
+      "rank": "05a.",
+      "points": 3,
+      "matchesPlayed": 2,
+      "wins3_0_3_1": 1,
+      "wins3_2": 0,
+      "losses3_1_3_0": 1,
+      "losses2_3": 0,
+      "setsWon": 4,
+      "setsLost": 3,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.618Z"
+  },
+  {
+    "teamId": "waremme-volley-b",
+    "name": "Waremme Volley B",
+    "seriesName": "Nationale 3 Dames D",
+    "ranking": {
+      "rank": "05b.",
+      "points": 3,
+      "matchesPlayed": 2,
+      "wins3_0_3_1": 1,
+      "wins3_2": 0,
+      "losses3_1_3_0": 1,
+      "losses2_3": 0,
+      "setsWon": 3,
+      "setsLost": 4,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.618Z"
+  },
+  {
+    "teamId": "tongerlo-v.c.-a",
+    "name": "Tongerlo V.C. A",
+    "seriesName": "Nationale 3 Dames D",
+    "ranking": {
+      "rank": "05c.",
+      "points": 3,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 1,
+      "wins3_2": 0,
+      "losses3_1_3_0": 2,
+      "losses2_3": 0,
+      "setsWon": 3,
+      "setsLost": 6,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.618Z"
+  },
+  {
+    "teamId": "lommersweiler-vbc-a",
+    "name": "Lommersweiler VBC A",
+    "seriesName": "Nationale 3 Dames D",
+    "ranking": {
+      "rank": "08.",
+      "points": 2,
+      "matchesPlayed": 2,
+      "wins3_0_3_1": 0,
+      "wins3_2": 1,
+      "losses3_1_3_0": 1,
+      "losses2_3": 0,
+      "setsWon": 3,
+      "setsLost": 5,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.618Z"
+  },
+  {
+    "teamId": "aubel-vbc-a",
+    "name": "Aubel VBC A",
+    "seriesName": "Nationale 3 Dames D",
+    "ranking": {
+      "rank": "09.",
+      "points": 1,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 0,
+      "wins3_2": 0,
+      "losses3_1_3_0": 2,
+      "losses2_3": 1,
+      "setsWon": 3,
+      "setsLost": 9,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.618Z"
+  },
+  {
+    "teamId": "whyzzle-dvh-hasselt-b",
+    "name": "Whyzzle DVH Hasselt B",
+    "seriesName": "Nationale 3 Dames D",
+    "ranking": {
+      "rank": "10a.",
+      "points": 0,
+      "matchesPlayed": 2,
+      "wins3_0_3_1": 0,
+      "wins3_2": 0,
+      "losses3_1_3_0": 2,
+      "losses2_3": 0,
+      "setsWon": 1,
+      "setsLost": 6,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.618Z"
+  },
+  {
+    "teamId": "sc-thimister-herve-a",
+    "name": "SC Thimister-Herve A",
+    "seriesName": "Nationale 3 Dames D",
+    "ranking": {
+      "rank": "10b.",
+      "points": 0,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 0,
+      "wins3_2": 0,
+      "losses3_1_3_0": 3,
+      "losses2_3": 0,
+      "setsWon": 1,
+      "setsLost": 9,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.618Z"
+  },
+  {
+    "teamId": "lizards-lubbeek-leuven-b",
+    "name": "Lizards Lubbeek-Leuven B",
+    "seriesName": "Nationale 3 Dames D",
+    "ranking": {
+      "rank": "10c.",
+      "points": 0,
+      "matchesPlayed": 3,
+      "wins3_0_3_1": 0,
+      "wins3_2": 0,
+      "losses3_1_3_0": 3,
+      "losses2_3": 0,
+      "setsWon": 0,
+      "setsLost": 9,
+      "forfaits": 0
+    },
+    "lastUpdated": "2025-09-30T09:05:35.618Z"
+  }
+]
